@@ -16,7 +16,7 @@ import (
 // Constants defining the API base URL and version.
 const (
 	// BaseUrl is the root URL for the Bitpin Market API.
-	BaseUrl = "https://api.bitpin.market"
+	BaseUrl = "https://api.bitpinex.com"
 
 	// Version specifies the API version.
 	Version = "v1"
@@ -209,10 +209,10 @@ func assertAuth(client *Client) error {
 // Example:
 //
 //	uri := client.createApiURI("/orders", "v1")
-//	// Result: "https://api.bitpin.market/api/v1/orders"
+//	// Result: "https://api.bitpinex.com/api/v1/orders"
 //
 //	uri := client.createApiURI("/trades", "")
-//	// Result: "https://api.bitpin.market/api/v1/trades" (uses default version)
+//	// Result: "https://api.bitpinex.com/api/v1/trades" (uses default version)
 func (c *Client) createApiURI(endpoint string, version string) string {
 	if version == "" {
 		version = Version

@@ -130,7 +130,7 @@ The SDK can be configured with various options:
 opts := bitpin.ClientOptions{
     HttpClient:   &http.Client{}, // Custom HTTP client
     Timeout:      10 * time.Second,
-    BaseUrl:      "https://api.bitpin.market", // Custom base URL
+    BaseUrl:      "https://api.bitpinex.com", // Custom base URL
     AutoAuth:     true,
     AutoAuth:     true,
     AutoRefresh:  true,
